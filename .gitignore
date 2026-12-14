@@ -1,0 +1,13 @@
+train/
+processed_data/
+pipeline_data/
+validation_albums/
+test_albums/
+*.pkl
+*.joblib
+*.zip
+*.csv
+*.npy
+__pycache__/
+.venv/
+.DS_Store
