@@ -718,42 +718,6 @@ plt.xlabel("Relative position in story")
 plt.title("Highlight Moments by Story Position")
 plt.xticks(rotation=45)
 plt.show()
-# %%
-## Final EDA Conclusions
-
-### Data Quality and Structure
-
-#- The dataset contains 57,776 photographs, 1,426 stories, 19 story categories and 25 photo label categories.
-#- No explicit missing values were detected. Potential structural missing values were identified in `Gap_from_prev`.
-#- All captions contain five consistent top-level JSON fields.
-#- Geographical coordinates are within valid ranges, although unrealistic movement patterns suggest potential metadata inconsistencies.
-
-### Story Segmentation
-
-#- After removing ground-truth noise photographs, 99.3% of stories are continuous.
-#- A 30-minute temporal threshold achieved a diagnostic boundary detection F1 score of 97.43%.
-#- Temporal gaps, geographical distances and POI changes demonstrate strong potential for story segmentation.
-#- Simple combinations of temporal and POI rules did not outperform the time-only baseline.
-
-### Noise Detection
-
-#- Noise photographs represent 9.14% of the dataset.
-#- Noise labels are consistent between `story_id` and `story_type`.
-#- The daily_life and document photo labels account for 56.16% of all noise photographs.
-#- Noise photographs generally have larger temporal gaps before and after the current photograph.
-
-### Story Classification
-
-#- Each identified story contains exactly one non-noise story category.
-#- Story sizes vary considerably across categories.
-#- Textual descriptions, photo labels, location categories and story-level contextual features should be evaluated for classification.
-
-### Highlight Moments
-
-#- The target is highly imbalanced, with only 8.39% of photographs labeled as key photos.
-#- Gathering and portrait photographs demonstrate relatively high key photo rates.
-#- Highlight Moments occur slightly more frequently during the early stages of a story.
-#- Semantic and story-level contextual features should be investigated during model development.
 
 ### Next Steps
 
